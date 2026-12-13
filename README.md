@@ -10,7 +10,7 @@ My work combines digital forensics research, practical AI automation, and tools 
 
 | Project | Problem and evidence | Status |
 |---|---|---|
-| [APK Sentinel](https://github.com/tmtz1/apk-sentinel) | Static Android package inspection without execution. [Synthetic report](https://github.com/tmtz1/apk-sentinel/blob/main/examples/apk-sentinel-sanitized-report.json) and [hard cases](https://github.com/tmtz1/apk-sentinel/blob/main/docs/real-world-hard-cases.md). | Public evidence package; [current availability](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json). |
+| [APK Sentinel](https://github.com/tmtz1/apk-sentinel) | Static Android package inspection without execution. [Synthetic report](https://github.com/tmtz1/apk-sentinel/blob/main/examples/apk-sentinel-sanitized-report.json) and [hard cases](https://github.com/tmtz1/apk-sentinel/blob/main/docs/real-world-hard-cases.md). | Production paid API; [current availability](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json). |
 | [Cloud model coding benchmark](https://github.com/tmtz1/willow-birdie-public-showcase/tree/main/docs/benchmarks/gpt-sol-receipt-validation) | Four assistants repair the same receipt-validation defect. Frozen baseline, candidate code and offline acceptance tests. | Research; runnable offline benchmark, not a general model ranking or live deployment. |
 | [RIVR](https://github.com/tmtz1/willow-birdie-public-showcase/blob/main/docs/rivr.md) | Read-only inspection of proprietary sensor recordings; inventory, timeline and viewer research. | Research; private implementation and public case study. |
 
