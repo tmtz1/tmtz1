@@ -1,36 +1,42 @@
 # T. Mtz
 
-**Founder / Principal · Willow & Birdie Innovations LLC**
+I explore how technology works, test what it's capable of, and build tools to solve practical problems. My current interests include digital forensics, local AI inference, AI agents, and experimental research on consumer hardware.
 
-I build software that helps people inspect digital evidence, automate repetitive work, and understand what their data actually supports.
+Through Willow & Birdie Innovations, I publish research, develop software, and share findings, including experiments that don't go as expected.
 
-My work combines digital forensics research, practical AI automation, and tools with repeatable, traceable results.
+**In Data There is Truth.**
 
 ## Featured work
 
-| Project | Problem and evidence | Status |
-|---|---|---|
-| [APK Sentinel](https://github.com/tmtz1/apk-sentinel) | Static Android package inspection without execution. [Synthetic report](https://github.com/tmtz1/apk-sentinel/blob/main/examples/apk-sentinel-sanitized-report.json) and [hard cases](https://github.com/tmtz1/apk-sentinel/blob/main/docs/real-world-hard-cases.md). | Production paid API; [current availability](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json). |
-| [Cloud model coding benchmark](https://github.com/tmtz1/willow-birdie-public-showcase/tree/main/docs/benchmarks/gpt-sol-receipt-validation) | Four assistants repair the same receipt-validation defect. Frozen baseline, candidate code and offline acceptance tests. | Research; runnable offline benchmark, not a general model ranking or live deployment. |
-| [RIVR](https://github.com/tmtz1/willow-birdie-public-showcase/blob/main/docs/rivr.md) | Read-only inspection of proprietary sensor recordings; inventory, timeline and viewer research. | Research; private implementation and public case study. |
+### [Cold Tail](https://github.com/tmtz1/cold-tail)
 
-The benchmark's **model inference is cloud-hosted**; local execution refers to the harness and generated-code tests. Separate [local inference research](https://github.com/tmtz1/willow-birdie-public-showcase/blob/main/docs/local-inference-benchmark.md) covers locally served models and historical hardware measurements.
+An experimental study of expert routing in a 114B video generation model on consumer hardware with 12 GB of VRAM and 48 GB of system RAM. Even when selected separately for each layer, head, and sampled step, the best 25% of experts covered only 70.96% of assignments on average, short of the 90% target.
 
-## My contribution
+[Research repository](https://github.com/tmtz1/cold-tail) · [Published study (DOI)](https://doi.org/10.5281/zenodo.25644540)
 
-APK Sentinel work spans the evidence/API contract, bounded analysis architecture, validation methodology and public technical documentation. Public records contain sanitized examples and explicit limits, not customer samples or proprietary implementation.
+### [Beyond the Leaderboard](https://github.com/tmtz1/local-llm-reliability)
 
-[Other work and project evidence](https://github.com/tmtz1/willow-birdie-public-showcase) · [RIVR case study](https://github.com/tmtz1/willow-birdie-public-showcase/blob/main/docs/rivr.md)
+A case study investigating local LLM reliability on consumer hardware, demonstrating how identical benchmark scores can conceal fundamentally different failure modes. The research examines structured output, factual honesty, uncertainty, and practical workload suitability.
 
-## Engineering principles
+[Research repository](https://github.com/tmtz1/local-llm-reliability) · [Published report (DOI)](https://doi.org/10.5281/zenodo.25647562)
 
-- Evidence over assertion; explain what a result supports.
-- Repeatable outputs with explicit uncertainty and partial-analysis states.
-- Unsupported inputs fail clearly.
-- Real inputs, regression tests and cleanup are part of correctness.
+### [APK Sentinel](https://github.com/tmtz1/apk-sentinel)
 
-## Contact
+A static Android package triage API designed to inspect APKs without installing or executing them. The public repository includes sanitized examples, technical documentation, and analysis limitations.
 
-For integrations, pilot discussions or business inquiries: [admin@willowbirdie.com](mailto:admin@willowbirdie.com). Do not email private samples or credentials.
+[Project](https://github.com/tmtz1/apk-sentinel) · [Current availability](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json)
 
-**Willow & Birdie Innovations** · *In Data There is Truth* · [Website](https://willowbirdie.com)
+## Research and engineering principles
+
+- Evidence over assertion.
+- Evaluate tools on real workloads and make limitations explicit.
+- Favor repeatable methods, traceable results, and meaningful validation.
+- Share negative findings as well as successes.
+- Be transparent about AI-assisted research, development, and review.
+
+## Find me
+
+- [Willow & Birdie Innovations](https://willowbirdie.com)
+- [Tmtz1 on YouTube](https://www.youtube.com/@tmtz2915)
+
+For business and technical inquiries: [admin@willowbirdie.com](mailto:admin@willowbirdie.com). Please do not send private samples or credentials.
