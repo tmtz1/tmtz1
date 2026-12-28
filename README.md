@@ -26,10 +26,6 @@ A static Android package triage API designed to inspect APKs without installing 
 
 [Project](https://github.com/tmtz1/apk-sentinel) · [Current availability](https://github.com/tmtz1/apk-sentinel/blob/main/product-status.json)
 
-### [Willow & Birdie Public Showcase](https://github.com/tmtz1/willow-birdie-public-showcase)
-
-A collection of technical case studies, benchmarks, project documentation, and public evidence from Willow & Birdie Innovations, including RIVR and earlier model evaluations.
-
 ## Research and engineering principles
 
 - Evidence over assertion.
